@@ -41,7 +41,7 @@ chrome_options.add_argument("--disable-blink-features=AutomationControlled") # M
 
 driver = webdriver.Chrome(options=chrome_options)
 
-driver.get("http://13.62.57.10:8001/#/mine/a2f4a7ac-823b-4d2c-be68-aff6176f52cd")
+driver.get("http://3.27.156.215:8001/#/mine/58d1bb3e-2f3f-47a8-ab02-82ce1d51b6ca")
 time.sleep(50000)
 
 div_element = driver.find_element(By.CLASS_NAME, "col-3")
